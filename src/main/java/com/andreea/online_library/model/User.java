@@ -1,4 +1,4 @@
-package com.andreea.online_library;
+package com.andreea.online_library.model;
 
 public class User {
     private String email;

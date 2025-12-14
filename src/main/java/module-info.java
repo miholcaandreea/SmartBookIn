@@ -13,8 +13,8 @@ module com.andreea.online_library {
     requires java.sql;
     requires java.desktop;
 
-    opens com.andreea.online_library to javafx.fxml;
-    exports com.andreea.online_library;
+    opens com.andreea.online_library.repository to javafx.fxml;
+    exports com.andreea.online_library.repository;
     opens com.andreea.online_library.connection to java.sql;
     exports com.andreea.online_library.connection;
 }

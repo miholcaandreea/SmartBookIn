@@ -20,17 +20,17 @@ public class HelloController {
     @FXML
     private void readerMouseClick(MouseEvent event){
         role=Role.READER;
-        changeStage(event,"reader-view.fxml");
+        changeStage(event,"/reader-view.fxml");
     }
     @FXML
     private void librarianMouseClick(MouseEvent event){
         role=Role.LIBRARIAN;
-        changeStage(event, "logIn-View.fxml");
+        changeStage(event, "/logIn-View.fxml");
     }
     @FXML
     private void administratorMouseClick(MouseEvent event){
         role=Role.ADMIN;
-        changeStage(event, "logIn-View.fxml");
+        changeStage(event, "/logIn-View.fxml");
     }
     public void changeStage(MouseEvent event,String name) {
         try{

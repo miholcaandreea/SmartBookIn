@@ -17,7 +17,7 @@ public class ReaderController extends HelloController {
     }
     @FXML
     private void readerSignInMouseClick(MouseEvent event) {
-        changeStage(event,"logIn-View.fxml");
+        changeStage(event,"/logIn-View.fxml");
     }
     @FXML
     private void readerRegisterMouseClick(MouseEvent event) {
